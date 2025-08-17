@@ -1,1 +1,2 @@
 Day-1:checked version of git in my computer
+Day:2 learned git-init,git-remote,git-branch -M, git-add,git-commit
