@@ -2,3 +2,4 @@ Day-1:checked version of git in my computer
 Day:2 learned git-init,git-remote,git-branch -M, git-add,git-commit,git-log
 Day-3: practiced cli and revised git commands
 revised mistakes of day3 and tried
+Day-4 : practice completed changes made
